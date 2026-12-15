@@ -31,17 +31,22 @@ and leaders think like builders of resilient companies.
 
 ## Upcoming speaking engagements
 
+**IntelliC0N 2027**  
+**Dates:** February 19-20, 2026  
+**Location:** Austin, Texas  
+**Session:** Your AI Coding Agent Looks Exactly Like Malware
+
+## Past speaking engagements
+
 **Black Hat Europe**  
 **Dates:** December 7-10, 2026  
 **Location:** London, UK  
-**Session:** Fleet EDR: One Open Source Stack for macOS Process, Network, and DNS Detection
-
-## Past speaking engagements
+**Session:** RawTrail: One Open Source Stack for macOS Process, Network, and DNS Detection
 
 **OWASP LASCON 2026**  
 **Dates:** October 29-30, 2026  
 **Location:** Austin, Texas  
-**Session:** Don't Let AI Trash Your Codebase: An AppSec Survival Guide
+**Session:** [Don't Let AI Trash Your Codebase: An AppSec Survival Guide](https://youtu.be/XgBsPl23FXY)
 
 **CYBR.SEC.CON 2026**  
 **Dates:** September 15-16, 2026  
