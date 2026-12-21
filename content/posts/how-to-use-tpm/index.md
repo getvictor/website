@@ -385,6 +385,10 @@ if err != nil {
 
 ## Further reading
 
+- **[Is Windows MDM ready for post-quantum cryptography? I tested it.](../windows-mdm-post-quantum/)**  
+  What happened when I asked Windows 11 for larger TPM-backed and software keys, post-quantum TLS, and an ML-DSA
+  certificate chain.
+
 - **[HTTP message signatures](../http-message-signatures/)**  
   Explore RFC 9421 for securing API requests with cryptographic signatures. See how industry leaders implement message
   signing and learn practical strategies for key distribution and replay attack prevention.

@@ -189,6 +189,10 @@ Different tools for different jobs. Just don't skip authentication.
 
 ## Further reading
 
+- **[Is Windows MDM ready for post-quantum cryptography? I tested it.](../windows-mdm-post-quantum/)**  
+  Testing which key sizes, hashes, and post-quantum algorithms the Windows 11 MDM client accepts for TLS and device
+  certificates.
+
 - **[HTTP message signatures](../http-message-signatures/)**  
   Deep dive into RFC 9421 with practical implementation guidance. Understand how HTTP message signatures work, when to
   use them, and see real-world examples from OpenAI, Cloudflare, and Mastodon.

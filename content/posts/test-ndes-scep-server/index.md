@@ -195,6 +195,9 @@ We also wrote a series of articles on
 
 In addition, we presented an example of [code signing a Windows application](../code-signing-windows/).
 
+We also tested [whether Windows MDM is ready for post-quantum cryptography](../windows-mdm-post-quantum/), including
+which SCEP key sizes Windows 11 accepts with and without a TPM.
+
 # Watch how to test a Windows NDES SCEP server
 
 {{< youtube JMHs6spfdvQ >}}

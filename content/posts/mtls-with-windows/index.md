@@ -248,6 +248,8 @@ In the following article, we will [create a custom Windows mTLS client using the
 
 Recently, we wrote an article on [testing a Windows NDES SCEP server](../test-ndes-scep-server).
 
+We also tested [whether Windows MDM is ready for post-quantum cryptography](../windows-mdm-post-quantum/), including which TLS groups and certificate key sizes Windows 11 accepts.
+
 ## mTLS with Windows certificate store video
 
 {{< youtube GuubP7vir1g >}}
